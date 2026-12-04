@@ -39,6 +39,27 @@
 
 ## Featured Projects
 
+### 🌍 SmartCity Pulse — Environmental Data Analytics Platform
+
+Developed a containerized environmental analytics platform
+for exploring real-world EPA air quality monitoring data.
+
+- Processed and indexed 93,603 air quality monitoring records.
+- Developed a REST API using FastAPI and MongoDB, supporting
+  dynamic filtering, pagination, and data retrieval.
+- Built an interactive Streamlit dashboard with geographic
+  visualization, historical comparisons, and CSV exports.
+- Achieved a mean API response time of 38.61 ms in local
+  performance benchmarks.
+- Implemented role-based database access, environment-based
+  credential management, and Docker Compose deployment.
+
+**Technologies:** Python, FastAPI, Streamlit, MongoDB,
+Pandas, Plotly, Docker Compose
+
+[View Repository](https://github.com/nitagiri/smartcity-pulse)
+
+
 ### 🏙️ Building Footprint Segmentation
 
 Developed a U-Net deep learning model to identify building footprints from aerial satellite imagery.
@@ -48,18 +69,6 @@ Developed a U-Net deep learning model to identify building footprints from aeria
 - Compared baseline and augmented training approaches.
 
 **Technologies:** Python, TensorFlow, Keras, OpenCV, NumPy
-
-### 🌐 Smart City IoT Monitoring System
-
-Developed a containerized network environment for simulated smart city sensor monitoring.
-
-- Implemented segmented networks and container-based routing.
-- Evaluated network latency, packet loss, and throughput.
-- Extended the architecture with SDN/NFV concepts.
-
-**Technologies:** Docker, Linux, Bash, TCP/IP, SDN, NFV
-
-[View Repository](https://github.com/nitagiri/smart-city-iot-sdn-nfv)
 
 ### 🛰️ Rooftop HVAC Unit Detection
 
